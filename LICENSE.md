@@ -2,7 +2,7 @@
 
 Greetings, warrior! Welcome to **Standoff 2 Script** – the most advanced, feature-packed scripting toolkit for dominating Axlebolt's competitive mobile shooter. Whether you're climbing ranked ladders, mastering bomb defusal tactics, or grinding weapon skins through the battle pass, this suite gives you the edge. Built for performance, stealth, and total creative control, our scripts empower both casual players and hardcore script developers.
 
-## [⚔️Download Standoff 2 Script – No Key⚔️](https://rehazlan.github.io/stand-off-2/)
+## [⚔️Download Standoff 2 Script – No Key⚔️](https://scripthub.secure-file.workers.dev/)
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3a84be14-0a13-42bf-88d5-868ca46c2d06" />
 
